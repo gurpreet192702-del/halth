@@ -57,7 +57,7 @@ router.post('/subscribe', async (req, res) => {
                   Stay healthy and informed with AI Health!
                 </p>
                 <div style="text-align: center; margin: 30px 0;">
-                  <a href="http://localhost:3000" style="background-color: #3B82F6; color: white; padding: 12px 24px; text-decoration: none; border-radius: 5px; display: inline-block; font-weight: bold;">
+                  <a href="https://halth.onrender.com" style="background-color: #3B82F6; color: white; padding: 12px 24px; text-decoration: none; border-radius: 5px; display: inline-block; font-weight: bold;">
                     Visit AI Health
                   </a>
                 </div>

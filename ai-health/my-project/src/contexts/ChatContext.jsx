@@ -20,8 +20,8 @@ export const ChatProvider = ({ children }) => {
   const [error, setError] = useState(null);
   const [hasLoadedConversations, setHasLoadedConversations] = useState(false);
 
-  const API_BASE_URL = 'http://localhost:5000/api';
-  const AI_API_URL = 'http://localhost:5001';
+  const API_BASE_URL = 'https://halth.onrender.com/api';
+  const AI_API_URL = 'https://halth.onrender.com';
 
   // Helper function for API calls
   const apiCall = async (endpoint, options = {}) => {
